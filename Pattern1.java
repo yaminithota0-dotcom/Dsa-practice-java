@@ -1,15 +1,15 @@
 import java.util.Scanner;
  class Solution {
-        public static void pattern(int n){
-        for(int i=0;i<n;i++){
-            for(int j=0;j<n;j++){
-                System.out.print("*");
-
+    public static void pattern(int n){
+            for(int i=0;i<n;i++){
+                for(int j=0;j<=n;j++){
+                    System.out.print("*");
+                }
+                System.out.println();
             }
-            System.out.println();
         }
     }
-}
+
 public class Pattern1 {
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
@@ -17,8 +17,9 @@ public class Pattern1 {
         int n=sc.nextInt();
         Solution.pattern(n);
         sc.close();
-
+        }
     }
 
-}
+    
+
 
