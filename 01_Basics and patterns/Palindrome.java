@@ -20,14 +20,7 @@ class Solution {
     }
             
 }
-class Palindrome {
-    public static void main(String[] args) {
-        Scanner sc=new Scanner(System.in);
-        System.out.print("Enter a number to check if it is palindrome or not: ");
-        int n=sc.nextInt();
-        Solution s=new Solution();
-        s.isPalindrome(n);
-    }
-}
+//testing git changes
+
 
     
